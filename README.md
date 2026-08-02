@@ -49,16 +49,6 @@ IBM HR Analytics Dataset (Kaggle)
 
 The objective of this project is to analyze HR data and create an interactive dashboard that helps understand employee demographics, salary patterns, satisfaction levels, and workforce distribution.
 
-## Dashboard Preview
-
-### Page 1
-
-(Add your first screenshot here)
-
-### Page 2
-
-(Add your second screenshot here)
-
 ## Skills Demonstrated
 
 - Data Cleaning
